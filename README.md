@@ -10,10 +10,6 @@
   i enjoy building software that solves real-world problems, exploring artificial intelligence, and turning ideas into working applications.
 </p>
 
-<div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=harsh-mali-2703&show_icons=true&theme=dark&hide_border=true" alt="GitHub Stats" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=harsh-mali-2703&theme=dark&hide_border=true" alt="GitHub Streak" />
-</div>
 
 <p>
   currently exploring generative ai, ai agents, machine learning, and full-stack development.
