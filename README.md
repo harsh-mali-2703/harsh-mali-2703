@@ -14,7 +14,7 @@
 
 <ul>
   <li>
-    <strong><a href="https://github.com/harsh-mali-2703/VoxAI">VoxAI</a></strong>: an ai-powered personal voice assistant that enables users to interact through text and voice. built using FastAPI, Next.js, Ollama, Faster-Whisper, and Piper TTS, with multilingual speech recognition and voice generation.
+    <strong><a href="https://github.com/harsh-mali-2703/VoxAI">VoxAI</a></strong>: an ai-powered personal voice assistant that enables users to interact through text and voice. built using FastAPI, Langgraph , Next.js, Ollama, Faster-Whisper, and Piper TTS, with multilingual speech recognition and voice generation.
     <br/>
     → <a href="https://github.com/harsh-mali-2703/VoxAI">Code</a>
   </li>
